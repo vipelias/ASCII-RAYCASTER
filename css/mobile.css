@@ -1,0 +1,28 @@
+.mobile-controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px;
+}
+
+.mobile-controls button {
+  min-width: 58px;
+  min-height: 55px;
+  font-size: 20px;
+}
+
+@media (max-width: 600px) {
+  .topbar h1 {
+    font-size: 20px;
+  }
+
+  #screen {
+    font-size: 7px;
+  }
+
+  .status,
+  .game-info {
+    font-size: 10px;
+  }
+}

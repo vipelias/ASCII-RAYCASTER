@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <title>ASCII RAYCASTER</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/terminal.css">
+  <link rel="stylesheet" href="css/mobile.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <h1>ASCII RAYCASTER</h1>
+    <span>3D ASCII ENGINE v1.0</span>
+  </header>
+
+  <main>
+
+    <section id="menu" class="panel">
+      <h2>BIENVENIDO AL LABERINTO</h2>
+      <p>Explora un mundo construido con caracteres.</p>
+      <button id="startButton">INICIAR JUEGO</button>
+    </section>
+
+    <section id="game" hidden>
+
+      <div class="status">
+        <span id="position">POS: 0, 0</span>
+        <span id="fps">FPS: 0</span>
+      </div>
+
+      <pre id="screen" aria-label="Vista del mundo 3D"></pre>
+
+      <div class="game-info">
+        <span id="direction">DIRECCIÓN: NORTE</span>
+        <span id="distance">DISTANCIA: 0</span>
+      </div>
+
+      <div class="mobile-controls">
+        <button id="turnLeft">◀</button>
+        <button id="moveForward">▲</button>
+        <button id="moveBackward">▼</button>
+        <button id="turnRight">▶</button>
+      </div>
+
+      <button id="exitButton">SALIR</button>
+
+    </section>
+
+  </main>
+
+  <script type="module" src="js/main.js"></script>
+
+</body>
+</html>
+--fin de mi codigo

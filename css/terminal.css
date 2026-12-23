@@ -1,0 +1,17 @@
+#screen {
+  text-shadow: 0 0 5px #00ff88;
+  box-shadow: 0 0 15px #003d20;
+}
+
+.topbar {
+  box-shadow: 0 3px 15px #003d20;
+}
+
+.panel {
+  border: 1px solid #00ff88;
+  box-shadow: 0 0 20px #003d20;
+}
+
+button:hover {
+  box-shadow: 0 0 15px #00ff88;
+}
